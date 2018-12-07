@@ -1,4 +1,5 @@
-    dealImg(signImg,w,h){
+    // 签名美化抠图的处理 signImg规定要使用图像、画布或视频
+    function dealImg(signImg,w,h){
       var context= canvas.getContext("2d");
       context.font = "20px Georgia";
       context.textAlign = 'center'; //文本水平对齐方式
